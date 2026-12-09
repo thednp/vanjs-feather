@@ -3,6 +3,9 @@
 A fully working vite starter template for [VanJS](https://vanjs.org) forked from
 [template-ssr-vanilla-ts](https://github.com/bluwy/create-vite-extra/tree/master/template-ssr-vanilla-ts).
 
+This demo is part of the vanjs-feather workspace: install dependencies from
+the repository root with `vp install`.
+
 **Features**:
 
 - SSR server powered by express;
@@ -19,18 +22,11 @@ git clone https://github.com/thednp/vite-starter-vanjs-ssr.git my-project
 cd my-project
 ```
 
-Run your favorite package manager installation script.
+Install dependencies with Vite+ (from the vanjs-feather repository root when
+working on this demo):
 
 ```bash
-npm install
-```
-
-```bash
-pnpm install
-```
-
-```bash
-deno install
+vp install
 ```
 
 ### Development
@@ -38,15 +34,7 @@ deno install
 Start the development server.
 
 ```bash
-npm run dev
-```
-
-```bash
-pnpm dev
-```
-
-```bash
-deno task dev
+vp run dev
 ```
 
 ### Preview
@@ -54,15 +42,7 @@ deno task dev
 Prerender the application and start the server.
 
 ```bash
-npm run preview
-```
-
-```bash
-pnpm preview
-```
-
-```bash
-deno task preview
+vp run preview
 ```
 
 ### Build a Static Application
@@ -70,13 +50,13 @@ deno task preview
 Prerender the application.
 
 ```bash
-npm run generate
+vp run generate
 ```
 
 Start the application.
 
 ```bash
-npm run start
+vp run start
 ```
 
 ### Build a Server-Side Rendering Application
@@ -84,13 +64,13 @@ npm run start
 Build the application.
 
 ```bash
-npm run build
+vp run build
 ```
 
 Start the application.
 
 ```bash
-npm run start
+vp run start
 ```
 
 ### Other Notes

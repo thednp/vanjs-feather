@@ -11,7 +11,7 @@ export const ArrowLeftCircle = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "10",
+      r: "10",
     }),
     polyline({ points: "12 8 8 12 12 16" }),
     line({

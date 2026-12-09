@@ -1,71 +1,66 @@
-name: CI
+name: ci
 
 on:
   push:
     branches:
       - main
     paths:
-      - src/**/*
-      - src/*
+      - src/**
+      - demo/src/**
+      - demo/index.html
+      - demo/package.json
+      - demo/tsconfig.json
+      - demo/vite.config.ts
       - package.json
+      - pnpm-lock.yaml
+      - pnpm-workspace.yaml
+      - tsconfig.json
+      - vite.config.ts
       - .github/workflows/ci.yml
-
   pull_request:
     branches:
       - main
     paths:
-      - src/**/*
-      - src/*
+      - src/**
+      - demo/src/**
+      - demo/index.html
+      - demo/package.json
+      - demo/tsconfig.json
+      - demo/vite.config.ts
       - package.json
+      - pnpm-lock.yaml
+      - pnpm-workspace.yaml
+      - tsconfig.json
+      - vite.config.ts
       - .github/workflows/ci.yml
 
 jobs:
-  build:
+  test:
     runs-on: ubuntu-24.04
     name: Test on Node
-
     steps:
-      - name: Checkout repo
-        uses: actions/checkout@v6
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Vite+
+        uses: voidzero-dev/setup-vp@v1.21.2
         with:
-          fetch-depth: 2
+          node-version: "24"
+          cache: true
 
-      - name: PNPM setup
-        uses: pnpm/action-setup@v4
+      - name: Check formatting, lint, and types
+        run: vp check
 
-      - name: Deno Setup
-        uses: denoland/setup-deno@v2
-        with:
-          deno-version: v2.x
+      - name: Run tests with coverage
+        run: vp test
 
-      - name: Node Setup
-        uses: actions/setup-node@v6
-        with:
-          node-version: 24
-          cache: pnpm
+      - name: Build package
+        run: vp pack
 
-      - name: Install dependencies
-        run: pnpm install --no-frozen-lockfile
+      - name: Build demo
+        run: vpr build:docs
 
-      # - name: Install doc dependencies
-      #   run: cd demo && pnpm install --no-frozen-lockfile
-
-      - name: Make sure to format
-        run: pnpm format
-
-      - name: Typecheck & ESLint
-        run: pnpm lint
-
-      - name: Build
-        run: pnpm build
-
-      # - name: Build Docs
-      #   run: pnpm build:docs
-
-      - name: Run Unit Tests
-        run: pnpm test
-
-      - name: Upload coverage report to coveralls.io...
+      - name: Upload coverage report to Coveralls
         uses: coverallsapp/github-action@master
         with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}          
+          github-token: ${{ secrets.GITHUB_TOKEN }}

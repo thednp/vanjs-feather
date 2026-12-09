@@ -8,7 +8,7 @@ export const CloudSnow = (props: Partial<SVGProps> = {}) => {
 
   return FeatherIcon(
     props,
-    path({ "d": "M20 17.58A5 5 0 0 0 18 8h-1.26A8 8 0 1 0 4 16.25" }),
+    path({ d: "M20 17.58A5 5 0 0 0 18 8h-1.26A8 8 0 1 0 4 16.25" }),
     line({
       x1: "8",
       y1: "16",

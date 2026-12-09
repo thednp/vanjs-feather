@@ -1,0 +1,84 @@
+# vanjs-feather
+
+> Feather icons for VanJS. All 287 Feather icons as TypeScript VanJS
+> components: plain functions returning `SVGSVGElement`, built on the shared
+> `FeatherIcon` helper with Feather defaults (24x24 viewBox, `currentColor`
+> stroke).
+
+Import named icons from the package root or from per-icon subpaths
+(`vanjs-feather/Activity`). Icons accept all SVG attributes as props,
+including reactive VanJS state/derived values; use kebab-case attribute names
+(`"stroke-width"`). Falsy props are dropped. A UMD build is available through
+the `browser` field (global `VanJSFeather`, `vanjs-core` mapped to `van`).
+`vanjs-core` is a peer dependency and is never bundled.
+
+## Installation
+
+```sh
+npm install vanjs-feather
+```
+
+```sh
+pnpm add vanjs-feather
+```
+
+```sh
+bun add vanjs-feather
+```
+
+```sh
+vp add vanjs-feather
+```
+
+## Documentation
+
+- [README](README.md): Installation summary and usage examples, plain and JSX.
+- [Agent guide](AGENTS.md): Architecture, commands, conventions, testing, and contribution boundaries.
+- [Demo](demo/README.md): The SSR/SSG demo application and its scripts.
+- [Package manifest](package.json): Package exports (root, per-icon subpaths, UMD browser entry), scripts, and dependencies.
+- [Vite+ guide](https://viteplus.dev/guide/): Official documentation for the development toolchain.
+- [License](LICENSE): MIT license.
+
+## Source Map
+
+- [Public API](src/index.ts): Re-exports of all 287 icon components.
+- [Icons](src/icons): One file per Feather icon following a single generated pattern.
+- [Icon builder](src/FeatherIcon.ts): Shared defaults, prop filtering, and SVG namespace.
+- [Types](src/types.ts): `SVGProps` with all SVG element attribute props.
+- [Tests](src/index.test.ts): Renders every exported icon plus a reactive-props test (happy-dom).
+- [Demo app](demo/src/app.ts): VanJS SSR/SSG site with icon preview and search.
+- [Demo server](demo/server.js): Express development and production server.
+- [Icon regeneration](experiments/generate.ts): Local script (gitignored scratch) that generates `src/icons/*.ts` from Feather with `vite-vanjs-svg`.
+
+## Development
+
+- [Vite+ configuration](vite.config.ts): Library build (`pack`: ESM per-icon entries + UMD), formatting, linting, testing, and staged checks.
+- [TypeScript configuration](tsconfig.json): Strict compiler settings and the `~` source alias.
+- [Demo configuration](demo/vite.config.ts): Vite+ config for the demo (Tailwind, `vite-plugin-vanjs`).
+- [CI workflow](.github/workflows/ci.yml): Automated check, test, package build, demo build, and coverage reporting.
+- [Publish workflow](.github/workflows/publish.yml): Publishes to npm on GitHub Release via Vite+.
+
+Use Vite+ from the repository root:
+
+```sh
+vp install
+vp check
+vp test
+vp pack
+vpr build:docs
+```
+
+`vp pack` builds ESM entries (`dist/index.js`, `dist/<icon>.js`) and the UMD
+bundle (`dist/index.umd.js`). `vpr build:docs` rebuilds the demo site into
+`docs/`. Run TypeScript scripts with `vpx <file>`. Tests use `vite-plus/test`;
+Vitest is provided by Vite+, not installed as a direct dependency. Do not edit
+generated files in `dist/`, `docs/`, `coverage/`, or `node_modules/` by hand;
+rebuild them instead.
+
+## Optional
+
+- [GitHub repository](https://github.com/thednp/vanjs-feather): Issues, releases, and project history.
+- [npm package](https://www.npmjs.com/package/vanjs-feather): Published package and installation details.
+- [Demo site](https://thednp.github.io/vanjs-feather): Live icon preview and search.
+- [VanJS](https://vanjs.org): The reactive UI library these components target.
+- [Feather Icons](https://feathericons.com): The upstream icon set.

@@ -11,7 +11,7 @@ export const Sun = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "5",
+      r: "5",
     }),
     line({
       x1: "12",

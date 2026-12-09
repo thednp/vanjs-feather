@@ -11,7 +11,7 @@ export const PauseCircle = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "10",
+      r: "10",
     }),
     line({
       x1: "10",

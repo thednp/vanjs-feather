@@ -9,8 +9,8 @@ export const Smartphone = (props: Partial<SVGProps> = {}) => {
   return FeatherIcon(
     props,
     rect({
-      "x": "5",
-      "y": "2",
+      x: "5",
+      y: "2",
       width: "14",
       height: "20",
       rx: "2",

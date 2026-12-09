@@ -8,7 +8,7 @@ export const Sunset = (props: Partial<SVGProps> = {}) => {
 
   return FeatherIcon(
     props,
-    path({ "d": "M17 18a5 5 0 0 0-10 0" }),
+    path({ d: "M17 18a5 5 0 0 0-10 0" }),
     line({
       x1: "12",
       y1: "9",

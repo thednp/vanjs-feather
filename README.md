@@ -6,47 +6,49 @@
 
 [<img width="100%" src="vanjs-feather.png" alt="vanjs-feather">](https://thednp.github.io/vanjs-feather)
 
-
 Feather icons for [VanJS](https://vanjs.org).
 
 Powered by:
 
-- [Vite](https://vitejs.dev) for tooling
+- [Vite+](https://viteplus.dev) for tooling
 - [Vite-Plugin-VanJS](https://github.com/thednp/vite-plugin-vanjs) for SSR support
-- [Vitest](https://vitest.dev) for unit tests
 - [TailwindCSS](https://tailwindcss.com) for demo styling
 - [VanJSConverter](https://github.com/vanjs-org/converter) for generating the source code
 
 ## Installation
 
 **Install with npm**:
+
 ```bash
 npm install vanjs-feather
 ```
 
 **Install with pnpm**:
+
 ```bash
 pnpm add vanjs-feather
 ```
 
 **Install with bun**:
+
 ```bash
 bun add vanjs-feather
 ```
 
-**Install with deno**:
-```bash
-deno install npm:vanjs-feather
-```
+**Install with Vite+**:
 
+```bash
+vp add vanjs-feather
+```
 
 ## Usage
 
 **Basic Usage**
-You can call any icon(s) within your VanJS app: 
+You can call any icon(s) within your VanJS app:
+
 ```ts
 import van from "vanjs-core";
-import { Activity } from "vanjs-feather/icons/Activity";
+import { Activity } from "vanjs-feather/Activity";
 const { main } = van.tags;
 
 const App = () => {
@@ -59,26 +61,30 @@ van.add(document.body, App());
 ```
 
 **JSX Usage**
-When using [vite-plugin-vanjs](https://github/thednp/vite-plugin-vanjs) with JSX transformation enabled you can call any icon(s) within your VanJS app: 
+When using [vite-plugin-vanjs](https://github/thednp/vite-plugin-vanjs) with JSX transformation enabled you can call any icon(s) within your VanJS app:
+
 ```tsx
 import van from "vanjs-core";
-import { Activity } from "vanjs-feather/icons/Activity";
+import { Activity } from "vanjs-feather/Activity";
 
 const App = () => {
-   return <main>
+  return (
+    <main>
       <Activity class="icon" style={{ color: "turquoise" }} />
-   </main>;
+    </main>
+  );
 };
 
 van.add(document.body, <App />);
 ```
 
 **Notes**
-* All `SVGSVGElement` attributes should be supported, even with reactive values;
-* Camel case attribute names are not supported and strongly discouraged (EG: use `"stroke-width"` instead of `strokeWidth`);
-* Since the feather library adds color to icons via the `stroke` property, any text `color` value inherited from parent elements would apply to your icons;
-* The `width` and `height` properties can change the scale of the icons, something you may not want when using custom `style` and / or `class`;
-* JSX transformation via [vite-plugin-vanjs](https://github/thednp/vite-plugin-vanjs) allows you to use `CSSStyleDeclaration` like objects for your icons and elements in general. 
+
+- All `SVGSVGElement` attributes should be supported, even with reactive values;
+- Camel case attribute names are not supported and strongly discouraged (EG: use `"stroke-width"` instead of `strokeWidth`);
+- Since the feather library adds color to icons via the `stroke` property, any text `color` value inherited from parent elements would apply to your icons;
+- The `width` and `height` properties can change the scale of the icons, something you may not want when using custom `style` and / or `class`;
+- JSX transformation via [vite-plugin-vanjs](https://github/thednp/vite-plugin-vanjs) allows you to use `CSSStyleDeclaration` like objects for your icons and elements in general.
 
 ## License
 

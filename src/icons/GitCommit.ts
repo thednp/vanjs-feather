@@ -11,7 +11,7 @@ export const GitCommit = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "4",
+      r: "4",
     }),
     line({
       x1: "1.05",

@@ -11,17 +11,17 @@ export const Target = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "10",
+      r: "10",
     }),
     circle({
       cx: "12",
       cy: "12",
-      "r": "6",
+      r: "6",
     }),
     circle({
       cx: "12",
       cy: "12",
-      "r": "2",
+      r: "2",
     }),
   );
 };

@@ -24,10 +24,12 @@
  * ```
  */
 export const cn = (...classNames: (string | false | null | undefined)[]) => {
-  let i = 0, tmp: string | false | null | undefined, str = "";
+  let i = 0,
+    tmp: string | false | null | undefined,
+    str = "";
   const len = classNames.length;
   for (; i < len; i++) {
-    if (tmp = classNames[i]) {
+    if ((tmp = classNames[i])) {
       if (typeof tmp === "string") {
         str += (str && " ") + tmp;
       }

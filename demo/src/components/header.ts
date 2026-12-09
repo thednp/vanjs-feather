@@ -27,14 +27,10 @@ export default function Header() {
           {
             class:
               "text-slate-600 hover:text-slate-950 dark:text-slate-400 dark:hover:text-slate-100 font-semibold font-stretch-125% flex items-center gap-2",
-            href:
-              "https://github.com/thednp/vanjs-feather/archive/refs/heads/main.zip",
+            href: "https://github.com/thednp/vanjs-feather/archive/refs/heads/main.zip",
           },
           DownloadCloud({ class: "h-6" }),
-          span(
-            { class: "sr-only sm:not-sr-only" },
-            "Download",
-          ),
+          span({ class: "sr-only sm:not-sr-only" }, "Download"),
         ),
       ),
       li(
@@ -46,10 +42,7 @@ export default function Header() {
             href: "https://github.com/thednp/vanjs-feather",
           },
           Github({ class: "h-6" }),
-          span(
-            { class: "sr-only sm:not-sr-only" },
-            "Github",
-          ),
+          span({ class: "sr-only sm:not-sr-only" }, "Github"),
         ),
       ),
     ),

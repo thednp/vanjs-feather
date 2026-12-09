@@ -11,12 +11,12 @@ export const Disc = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "10",
+      r: "10",
     }),
     circle({
       cx: "12",
       cy: "12",
-      "r": "3",
+      r: "3",
     }),
   );
 };

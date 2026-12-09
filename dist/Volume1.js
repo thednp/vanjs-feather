@@ -1,0 +1,10 @@
+import van from "vanjs-core";
+import { n as svgNamespace, t as FeatherIcon } from "./FeatherIcon-Ck6NgrAf.js";
+// src/icons/Volume1.ts
+const Volume1 = (props = {}) => {
+	const { polygon, path } = van.tags(svgNamespace);
+	return FeatherIcon(props, polygon({ points: "11 5 6 9 2 9 2 15 6 15 11 19 11 5" }), path({ d: "M15.54 8.46a5 5 0 0 1 0 7.07" }));
+};
+export { Volume1 };
+
+//# sourceMappingURL=Volume1.js.map

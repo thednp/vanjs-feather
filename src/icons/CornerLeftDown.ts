@@ -9,6 +9,6 @@ export const CornerLeftDown = (props: Partial<SVGProps> = {}) => {
   return FeatherIcon(
     props,
     polyline({ points: "14 15 9 20 4 15" }),
-    path({ "d": "M20 4h-7a4 4 0 0 0-4 4v12" }),
+    path({ d: "M20 4h-7a4 4 0 0 0-4 4v12" }),
   );
 };

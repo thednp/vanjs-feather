@@ -11,9 +11,9 @@ export const Frown = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "10",
+      r: "10",
     }),
-    path({ "d": "M16 16s-1.5-2-4-2-4 2-4 2" }),
+    path({ d: "M16 16s-1.5-2-4-2-4 2-4 2" }),
     line({
       x1: "9",
       y1: "9",

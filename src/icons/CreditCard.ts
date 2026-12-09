@@ -9,8 +9,8 @@ export const CreditCard = (props: Partial<SVGProps> = {}) => {
   return FeatherIcon(
     props,
     rect({
-      "x": "1",
-      "y": "4",
+      x: "1",
+      y: "4",
       width: "22",
       height: "16",
       rx: "2",

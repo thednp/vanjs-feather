@@ -29,7 +29,7 @@ export const DivideCircle = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "10",
+      r: "10",
     }),
   );
 };

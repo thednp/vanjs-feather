@@ -11,7 +11,7 @@ export const ZoomOut = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "11",
       cy: "11",
-      "r": "8",
+      r: "8",
     }),
     line({
       x1: "21",

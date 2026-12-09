@@ -11,7 +11,7 @@ export const Divide = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "6",
-      "r": "2",
+      r: "2",
     }),
     line({
       x1: "5",
@@ -22,7 +22,7 @@ export const Divide = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "18",
-      "r": "2",
+      r: "2",
     }),
   );
 };

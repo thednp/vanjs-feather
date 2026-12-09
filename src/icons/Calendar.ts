@@ -9,8 +9,8 @@ export const Calendar = (props: Partial<SVGProps> = {}) => {
   return FeatherIcon(
     props,
     rect({
-      "x": "3",
-      "y": "4",
+      x: "3",
+      y: "4",
       width: "18",
       height: "18",
       rx: "2",

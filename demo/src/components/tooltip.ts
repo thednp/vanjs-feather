@@ -14,9 +14,7 @@ const Tooltip = (props: TooltipProps = {}, ...children: ChildDom[]) => {
     class: cn("tooltip", className),
     "data-tip": tip || "Tooltip",
   });
-  return (
-    div(newProps, children)
-  );
+  return div(newProps, children);
 };
 
 export default Tooltip;

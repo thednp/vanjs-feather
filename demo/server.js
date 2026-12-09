@@ -18,16 +18,11 @@ const resolve = (p) => path.resolve(__dirname, p);
 
 // Cached production assets
 const templateHtml = isProduction
-  ? await fs.readFile(
-    `./dist/${isStatic ? "static" : "client"}/index.html`,
-    "utf-8",
-  )
+  ? await fs.readFile(`./dist/${isStatic ? "static" : "client"}/index.html`, "utf-8")
   : "";
 
 function findEntry() {
-  const paths = [".tsx", ".jsx", ".ts", ".js"].map((ext) =>
-    `/src/entry-server${ext}`
-  );
+  const paths = [".tsx", ".jsx", ".ts", ".js"].map((ext) => `/src/entry-server${ext}`);
   const path = paths.find((path) => existsSync(resolve(path.slice(1))));
 
   return path || "/src/entry-server.js";
@@ -35,12 +30,7 @@ function findEntry() {
 
 // Cached production manifest
 const manifest = isProduction
-  ? JSON.parse(
-    await fs.readFile(
-      resolve("dist/client/.vite/ssr-manifest.json"),
-      "utf-8",
-    ),
-  )
+  ? JSON.parse(await fs.readFile(resolve("dist/client/.vite/ssr-manifest.json"), "utf-8"))
   : {};
 
 // Create http server
@@ -119,16 +109,13 @@ app.use("*all", async (req, res) => {
           `./dist/static${url?.length > 0 ? "/" + url : ""}/index.html`,
           "utf-8",
         );
-      } catch (error) {
+      } catch {
         // If exact path fails, try to find a 404.html going up the directory tree
         let currentPath = urlParts;
         if (currentPath.length > 0) {
           while (currentPath.length > 0) {
             try {
-              html = await fs.readFile(
-                `./dist/static/${currentPath.join("/")}/404.html`,
-                "utf-8",
-              );
+              html = await fs.readFile(`./dist/static/${currentPath.join("/")}/404.html`, "utf-8");
               break;
             } catch {
               currentPath.pop();
@@ -137,10 +124,7 @@ app.use("*all", async (req, res) => {
         }
         if (!html) {
           try {
-            html = await fs.readFile(
-              "./dist/static/404.html",
-              "utf-8",
-            );
+            html = await fs.readFile("./dist/static/404.html", "utf-8");
           } catch {
             html = "Page not found and no route configured for 404 page.";
           }
@@ -164,9 +148,5 @@ app.use("*all", async (req, res) => {
 
 // Start http server
 app.listen(port, () => {
-  console.log(
-    `Server ${
-      isStatic ? "SSG" : "SSR"
-    } mode started at http://localhost:${port}`,
-  );
+  console.log(`Server ${isStatic ? "SSG" : "SSR"} mode started at http://localhost:${port}`);
 });

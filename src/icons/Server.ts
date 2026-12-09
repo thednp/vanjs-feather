@@ -9,16 +9,16 @@ export const Server = (props: Partial<SVGProps> = {}) => {
   return FeatherIcon(
     props,
     rect({
-      "x": "2",
-      "y": "2",
+      x: "2",
+      y: "2",
       width: "20",
       height: "8",
       rx: "2",
       ry: "2",
     }),
     rect({
-      "x": "2",
-      "y": "14",
+      x: "2",
+      y: "14",
       width: "20",
       height: "8",
       rx: "2",

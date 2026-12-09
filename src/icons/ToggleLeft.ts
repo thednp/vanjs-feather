@@ -9,8 +9,8 @@ export const ToggleLeft = (props: Partial<SVGProps> = {}) => {
   return FeatherIcon(
     props,
     rect({
-      "x": "1",
-      "y": "5",
+      x: "1",
+      y: "5",
       width: "22",
       height: "14",
       rx: "7",
@@ -19,7 +19,7 @@ export const ToggleLeft = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "8",
       cy: "12",
-      "r": "3",
+      r: "3",
     }),
   );
 };

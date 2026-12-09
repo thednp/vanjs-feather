@@ -1,0 +1,15 @@
+import van from "vanjs-core";
+import { n as svgNamespace, t as FeatherIcon } from "./FeatherIcon-Ck6NgrAf.js";
+// src/icons/ExternalLink.ts
+const ExternalLink = (props = {}) => {
+	const { path, polyline, line } = van.tags(svgNamespace);
+	return FeatherIcon(props, path({ d: "M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" }), polyline({ points: "15 3 21 3 21 9" }), line({
+		x1: "10",
+		y1: "14",
+		x2: "21",
+		y2: "3"
+	}));
+};
+export { ExternalLink };
+
+//# sourceMappingURL=ExternalLink.js.map

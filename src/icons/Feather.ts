@@ -8,7 +8,7 @@ export const Feather = (props: Partial<SVGProps> = {}) => {
 
   return FeatherIcon(
     props,
-    path({ "d": "M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z" }),
+    path({ d: "M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z" }),
     line({
       x1: "16",
       y1: "8",

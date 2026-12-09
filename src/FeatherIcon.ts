@@ -5,14 +5,9 @@ import van from "vanjs-core";
 export const svgNamespace = "http://www.w3.org/2000/svg";
 
 // VanJS Feather - FeatherIcon
-export const FeatherIcon = (
-  initialProps: Partial<SVGProps> = {},
-  ...children: ChildDom[]
-) => {
+export const FeatherIcon = (initialProps: Partial<SVGProps> = {}, ...children: ChildDom[]) => {
   const { svg } = van.tags(svgNamespace);
-  const props = Object.fromEntries(
-    Object.entries(initialProps).filter(([_, val]) => val),
-  );
+  const props = Object.fromEntries(Object.entries(initialProps).filter(([, val]) => val));
 
   const defaultProps: Partial<SVGProps> = {
     xmlns: svgNamespace,

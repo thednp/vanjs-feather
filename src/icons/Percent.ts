@@ -17,12 +17,12 @@ export const Percent = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "6.5",
       cy: "6.5",
-      "r": "2.5",
+      r: "2.5",
     }),
     circle({
       cx: "17.5",
       cy: "17.5",
-      "r": "2.5",
+      r: "2.5",
     }),
   );
 };

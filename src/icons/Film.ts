@@ -9,8 +9,8 @@ export const Film = (props: Partial<SVGProps> = {}) => {
   return FeatherIcon(
     props,
     rect({
-      "x": "2",
-      "y": "2",
+      x: "2",
+      y: "2",
       width: "20",
       height: "20",
       rx: "2.18",

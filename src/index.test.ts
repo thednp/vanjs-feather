@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-import { expect, test } from "vitest";
+import { expect, test } from "vite-plus/test";
 import van from "vanjs-core";
 import * as VanJSFeather from ".";
 
@@ -8,9 +8,9 @@ const Icons = Object.entries(VanJSFeather);
 Icons.forEach(([name, icon], idx) => {
   test(`Test ${name} icon`, () => {
     if (idx === 0) {
-      expect(
-        icon({ class: "test", id: "test-" + name, style: "display: block" }),
-      ).toBeInstanceOf(SVGElement);
+      expect(icon({ class: "test", id: "test-" + name, style: "display: block" })).toBeInstanceOf(
+        SVGElement,
+      );
     } else {
       expect(icon()).toBeInstanceOf(SVGElement);
     }

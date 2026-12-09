@@ -11,12 +11,12 @@ export const Chrome = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "10",
+      r: "10",
     }),
     circle({
       cx: "12",
       cy: "12",
-      "r": "4",
+      r: "4",
     }),
     line({
       x1: "21.17",

@@ -133,14 +133,7 @@ interface AriaAttributes {
    *
    * @deprecated In ARIA 1.1
    */
-  "aria-dropeffect"?:
-    | "none"
-    | "copy"
-    | "execute"
-    | "link"
-    | "move"
-    | "popup"
-    | undefined;
+  "aria-dropeffect"?: "none" | "copy" | "execute" | "link" | "move" | "popup" | undefined;
   /**
    * Identifies the element that provides an error message for the object.
    *
@@ -189,13 +182,7 @@ interface AriaAttributes {
    *
    * @see aria-errormessage.
    */
-  "aria-invalid"?:
-    | boolean
-    | "false"
-    | "true"
-    | "grammar"
-    | "spelling"
-    | undefined;
+  "aria-invalid"?: boolean | "false" | "true" | "grammar" | "spelling" | undefined;
   /**
    * Indicates keyboard shortcuts that an author has implemented to activate or give focus to an
    * element.
@@ -407,9 +394,7 @@ interface AriaAttributes {
 }
 
 interface NewViewportSVGAttributes<T>
-  extends
-    CoreSVGAttributes<T>,
-    Pick<PresentationSVGAttributes, "overflow" | "clip"> {
+  extends CoreSVGAttributes<T>, Pick<PresentationSVGAttributes, "overflow" | "clip"> {
   viewBox?: string | undefined;
 }
 
@@ -417,23 +402,22 @@ interface TransformableSVGAttributes {
   transform?: string | undefined;
 }
 
-interface ContainerElementSVGAttributes<T> extends
-  CoreSVGAttributes<T>,
-  Pick<
-    PresentationSVGAttributes,
-    | "clip-path"
-    | "mask"
-    | "cursor"
-    | "opacity"
-    | "filter"
-    | "enable-background"
-    | "color-interpolation"
-    | "color-rendering"
-  > {}
-interface FilterPrimitiveElementSVGAttributes<T>
+interface ContainerElementSVGAttributes<T>
   extends
     CoreSVGAttributes<T>,
-    Pick<PresentationSVGAttributes, "color-interpolation-filters"> {
+    Pick<
+      PresentationSVGAttributes,
+      | "clip-path"
+      | "mask"
+      | "cursor"
+      | "opacity"
+      | "filter"
+      | "enable-background"
+      | "color-interpolation"
+      | "color-rendering"
+    > {}
+interface FilterPrimitiveElementSVGAttributes<T>
+  extends CoreSVGAttributes<T>, Pick<PresentationSVGAttributes, "color-interpolation-filters"> {
   x?: number | string | undefined;
   y?: number | string | undefined;
   width?: number | string | undefined;
@@ -476,25 +460,10 @@ interface PresentationSVGAttributes {
   "clip-path"?: string | undefined;
   "clip-rule"?: "nonzero" | "evenodd" | "inherit" | undefined;
   color?: string | undefined;
-  "color-interpolation"?:
-    | "auto"
-    | "sRGB"
-    | "linearRGB"
-    | "inherit"
-    | undefined;
-  "color-interpolation-filters"?:
-    | "auto"
-    | "sRGB"
-    | "linearRGB"
-    | "inherit"
-    | undefined;
+  "color-interpolation"?: "auto" | "sRGB" | "linearRGB" | "inherit" | undefined;
+  "color-interpolation-filters"?: "auto" | "sRGB" | "linearRGB" | "inherit" | undefined;
   "color-profile"?: string | undefined;
-  "color-rendering"?:
-    | "auto"
-    | "optimizeSpeed"
-    | "optimizeQuality"
-    | "inherit"
-    | undefined;
+  "color-rendering"?: "auto" | "optimizeSpeed" | "optimizeQuality" | "inherit" | undefined;
   cursor?: string | undefined;
   direction?: "ltr" | "rtl" | "inherit" | undefined;
   display?: string | undefined;
@@ -512,11 +481,11 @@ interface PresentationSVGAttributes {
     | undefined;
   "enable-background"?: string | undefined;
   fill?: string | undefined;
-  "fill-opacity"?: number | string | "inherit" | undefined;
+  "fill-opacity"?: number | string | undefined;
   "fill-rule"?: "nonzero" | "evenodd" | "inherit" | undefined;
   filter?: string | undefined;
   "flood-color"?: string | undefined;
-  "flood-opacity"?: number | string | "inherit" | undefined;
+  "flood-opacity"?: number | string | undefined;
   "font-family"?: string | undefined;
   "font-size"?: string | undefined;
   "font-size-adjust"?: number | string | undefined;
@@ -526,12 +495,7 @@ interface PresentationSVGAttributes {
   "font-weight"?: number | string | undefined;
   "glyph-orientation-horizontal"?: string | undefined;
   "glyph-orientation-vertical"?: string | undefined;
-  "image-rendering"?:
-    | "auto"
-    | "optimizeQuality"
-    | "optimizeSpeed"
-    | "inherit"
-    | undefined;
+  "image-rendering"?: "auto" | "optimizeQuality" | "optimizeSpeed" | "inherit" | undefined;
   kerning?: string | undefined;
   "letter-spacing"?: number | string | undefined;
   "lighting-color"?: string | undefined;
@@ -539,7 +503,7 @@ interface PresentationSVGAttributes {
   "marker-mid"?: string | undefined;
   "marker-start"?: string | undefined;
   mask?: string | undefined;
-  opacity?: number | string | "inherit" | undefined;
+  opacity?: number | string | undefined;
   overflow?: "visible" | "hidden" | "scroll" | "auto" | "inherit" | undefined;
   pathLength?: string | number | undefined;
   "pointer-events"?:
@@ -564,21 +528,14 @@ interface PresentationSVGAttributes {
     | "inherit"
     | undefined;
   "stop-color"?: string | undefined;
-  "stop-opacity"?: number | string | "inherit" | undefined;
+  "stop-opacity"?: number | string | undefined;
   stroke?: string | undefined;
   "stroke-dasharray"?: string | undefined;
   "stroke-dashoffset"?: number | string | undefined;
   "stroke-linecap"?: "butt" | "round" | "square" | "inherit" | undefined;
-  "stroke-linejoin"?:
-    | "arcs"
-    | "bevel"
-    | "miter"
-    | "miter-clip"
-    | "round"
-    | "inherit"
-    | undefined;
-  "stroke-miterlimit"?: number | string | "inherit" | undefined;
-  "stroke-opacity"?: number | string | "inherit" | undefined;
+  "stroke-linejoin"?: "arcs" | "bevel" | "miter" | "miter-clip" | "round" | "inherit" | undefined;
+  "stroke-miterlimit"?: number | string | undefined;
+  "stroke-opacity"?: number | string | undefined;
   "stroke-width"?: number | string | undefined;
   "text-anchor"?: "start" | "middle" | "end" | "inherit" | undefined;
   "text-decoration"?:
@@ -599,20 +556,10 @@ interface PresentationSVGAttributes {
   "unicode-bidi"?: string | undefined;
   visibility?: "visible" | "hidden" | "collapse" | "inherit" | undefined;
   "word-spacing"?: number | string | undefined;
-  "writing-mode"?:
-    | "lr-tb"
-    | "rl-tb"
-    | "tb-rl"
-    | "lr"
-    | "rl"
-    | "tb"
-    | "inherit"
-    | undefined;
+  "writing-mode"?: "lr-tb" | "rl-tb" | "tb-rl" | "lr" | "rl" | "tb" | "inherit" | undefined;
 }
 interface NewViewportSVGAttributes<T>
-  extends
-    CoreSVGAttributes<T>,
-    Pick<PresentationSVGAttributes, "overflow" | "clip"> {
+  extends CoreSVGAttributes<T>, Pick<PresentationSVGAttributes, "overflow" | "clip"> {
   viewBox?: string | undefined;
 }
 interface ZoomAndPanSVGAttributes {
@@ -648,6 +595,4 @@ export type SVGProps = {
     | undefined;
 };
 
-export type SVGTag = (
-  props?: Partial<SVGProps>,
-) => SVGSVGElement;
+export type SVGTag = (props?: Partial<SVGProps>) => SVGSVGElement;

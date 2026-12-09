@@ -9,8 +9,8 @@ export const Battery = (props: Partial<SVGProps> = {}) => {
   return FeatherIcon(
     props,
     rect({
-      "x": "1",
-      "y": "6",
+      x: "1",
+      y: "6",
       width: "18",
       height: "12",
       rx: "2",

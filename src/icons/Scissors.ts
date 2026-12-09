@@ -11,12 +11,12 @@ export const Scissors = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "6",
       cy: "6",
-      "r": "3",
+      r: "3",
     }),
     circle({
       cx: "6",
       cy: "18",
-      "r": "3",
+      r: "3",
     }),
     line({
       x1: "20",

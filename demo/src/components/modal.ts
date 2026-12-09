@@ -36,21 +36,20 @@ export const Modal = (
       // close button
       form(
         { method: "dialog" },
-        button({
-          type: "submit",
-          class:
-            "btn btn-sm btn-circle btn-ghost cursor-pointer absolute right-2 top-2",
-        }, "✕"),
+        button(
+          {
+            type: "submit",
+            class: "btn btn-sm btn-circle btn-ghost cursor-pointer absolute right-2 top-2",
+          },
+          "✕",
+        ),
       ),
       h3({ class: "font-bold text-lg mb-3" }, title ? title : "Notification"),
       children as ChildDom,
     ),
     // backdrop close — second form covers screen [1]
     closeOnBackdrop
-      ? form(
-        { method: "dialog", class: "modal-backdrop" },
-        button({ type: "submit" }, "close"),
-      )
+      ? form({ method: "dialog", class: "modal-backdrop" }, button({ type: "submit" }, "close"))
       : null,
   );
 };

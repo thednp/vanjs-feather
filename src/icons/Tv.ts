@@ -9,8 +9,8 @@ export const Tv = (props: Partial<SVGProps> = {}) => {
   return FeatherIcon(
     props,
     rect({
-      "x": "2",
-      "y": "7",
+      x: "2",
+      y: "7",
       width: "20",
       height: "15",
       rx: "2",
